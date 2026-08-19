@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>青海行前手册 · 一条走廊、一座熔炉、一块资源飞地</title>
+<meta name="description" content="去青海之前值得知道的历史脉络、民族人文、支柱产业，以及书影音清单和路线建议。">
+<style>
+:root{
+  --bg:#fbf9f5; --bg-soft:#f3efe6; --card:#ffffff; --ink:#1c1a17; --ink-2:#4a453d;
+  --ink-3:#7d7568; --line:#e2dbcd; --accent:#9a5b2c; --accent-soft:#f0e2d3;
+  --blue:#2f5d7c; --blue-soft:#e2ecf3; --green:#3d6b4a; --green-soft:#e2efe5;
+  --maxw:820px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#16150f; --bg-soft:#1e1d16; --card:#211f18; --ink:#eee9df; --ink-2:#c4bcaa;
+    --ink-3:#8e8574; --line:#38352b; --accent:#d99b63; --accent-soft:#33281d;
+    --blue:#8fbcd8; --blue-soft:#1d2a33; --green:#8bc09a; --green-soft:#1c2a20;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:72px}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  font-size:16.5px; line-height:1.85; -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%}
+a{color:var(--accent); text-underline-offset:3px}
+
+/* ---------- top nav ---------- */
+.topbar{
+  position:sticky; top:0; z-index:50; background:color-mix(in srgb,var(--bg) 92%,transparent);
+  backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
+}
+.topbar .inner{max-width:var(--maxw); margin:0 auto; padding:9px 20px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none}
+.topbar .inner::-webkit-scrollbar{display:none}
+.topbar a{
+  flex:0 0 auto; font-size:13.5px; text-decoration:none; color:var(--ink-2);
+  padding:5px 11px; border-radius:99px; white-space:nowrap;
+}
+.topbar a:hover{background:var(--bg-soft); color:var(--ink)}
+
+/* ---------- layout ---------- */
+main{max-width:var(--maxw); margin:0 auto; padding:0 20px 96px}
+header.hero{max-width:var(--maxw); margin:0 auto; padding:56px 20px 30px}
+.kicker{font-size:12.5px; letter-spacing:.22em; color:var(--accent); font-weight:600; margin:0 0 14px}
+h1{font-size:clamp(30px,6.4vw,44px); line-height:1.22; margin:0 0 18px; letter-spacing:-.01em; font-weight:800}
+.lede{font-size:17.5px; color:var(--ink-2); margin:0 0 8px}
+.lede strong{color:var(--ink)}
+
+h2{
+  font-size:clamp(21px,4.4vw,26px); margin:64px 0 6px; letter-spacing:-.005em; font-weight:750;
+  padding-top:14px; border-top:2px solid var(--ink); display:inline-block;
+}
+h2 .num{color:var(--ink-3); font-weight:600; margin-right:.5em; font-variant-numeric:tabular-nums}
+.h2sub{color:var(--ink-3); font-size:14.5px; margin:0 0 26px}
+h3{font-size:17.5px; margin:34px 0 8px; font-weight:700}
+h4{font-size:15.5px; margin:22px 0 4px; font-weight:700; color:var(--ink-2)}
+p{margin:0 0 14px}
+strong{font-weight:700}
+
+/* ---------- components ---------- */
+.callout{
+  background:var(--bg-soft); border:1px solid var(--line); border-radius:12px;
+  padding:16px 18px; margin:22px 0; font-size:15.5px; color:var(--ink-2);
+}
+.callout p:last-child{margin-bottom:0}
+.callout.tip{border-left:3px solid var(--accent)}
+.callout.warn{border-left:3px solid var(--blue)}
+
+/* timeline */
+.tl{list-style:none; padding:0; margin:26px 0 0; border-left:2px solid var(--line)}
+.tl li{position:relative; padding:0 0 26px 24px}
+.tl li::before{
+  content:""; position:absolute; left:-6px; top:11px; width:10px; height:10px;
+  border-radius:50%; background:var(--accent); border:2px solid var(--bg);
+}
+.tl .era{font-weight:750; font-size:16px; display:block; margin-bottom:2px}
+.tl .yr{color:var(--ink-3); font-size:13px; font-weight:600; letter-spacing:.04em; margin-left:8px}
+.tl p{font-size:15.5px; color:var(--ink-2); margin:0}
+
+/* cards */
+.grid{display:grid; gap:12px; margin:22px 0}
+@media(min-width:620px){ .grid.two{grid-template-columns:1fr 1fr} }
+.card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:15px 17px}
+.card h4{margin:0 0 5px; font-size:15.5px; color:var(--ink)}
+.card p{font-size:14.5px; color:var(--ink-2); margin:0}
+.card .tag{
+  display:inline-block; font-size:11.5px; font-weight:700; letter-spacing:.06em;
+  padding:2px 8px; border-radius:99px; background:var(--accent-soft); color:var(--accent);
+  margin-bottom:7px;
+}
+.card .tag.b{background:var(--blue-soft); color:var(--blue)}
+.card .tag.g{background:var(--green-soft); color:var(--green)}
+
+/* stat row */
+.stats{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin:20px 0}
+.stat{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:13px 15px}
+.stat .n{font-size:22px; font-weight:800; letter-spacing:-.02em; font-variant-numeric:tabular-nums; display:block; line-height:1.25}
+.stat .l{font-size:12.5px; color:var(--ink-3); line-height:1.5; display:block; margin-top:3px}
+
+/* table */
+.tablewrap{overflow-x:auto; margin:20px 0; border:1px solid var(--line); border-radius:12px; background:var(--card)}
+table{border-collapse:collapse; width:100%; min-width:520px; font-size:14.5px}
+th,td{padding:10px 14px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top}
+th{background:var(--bg-soft); font-weight:700; font-size:13px; letter-spacing:.03em; color:var(--ink-2); white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.num{font-variant-numeric:tabular-nums; white-space:nowrap}
+
+/* checklist */
+.check{list-style:none; padding:0; margin:16px 0}
+.check li{
+  background:var(--card); border:1px solid var(--line); border-radius:11px;
+  padding:13px 15px; margin-bottom:9px; display:flex; gap:12px; align-items:flex-start;
+}
+.check input{margin-top:6px; width:17px; height:17px; flex:0 0 auto; accent-color:var(--accent); cursor:pointer}
+.check .body{flex:1; min-width:0}
+.check .t{font-weight:700; font-size:15.5px; line-height:1.5}
+.check .meta{font-size:12.5px; color:var(--ink-3); margin-top:1px}
+.check .d{font-size:14.5px; color:var(--ink-2); margin-top:5px}
+.check li.done{opacity:.5}
+.check li.done .t{text-decoration:line-through}
+.pick{
+  display:inline-block; font-size:11px; font-weight:800; letter-spacing:.08em;
+  color:#fff; background:var(--accent); padding:1px 7px; border-radius:4px; margin-left:7px;
+  vertical-align:2px;
+}
+.resetbtn{
+  font:inherit; font-size:12.5px; color:var(--ink-3); background:none; border:1px solid var(--line);
+  padding:4px 11px; border-radius:99px; cursor:pointer; margin-top:2px;
+}
+.resetbtn:hover{color:var(--ink); border-color:var(--ink-3)}
+
+/* route */
+.route{display:flex; flex-wrap:wrap; gap:7px; align-items:center; margin:18px 0 6px}
+.route span{
+  background:var(--card); border:1px solid var(--line); border-radius:8px;
+  padding:6px 11px; font-size:14px; font-weight:600;
+}
+.route i{color:var(--ink-3); font-style:normal}
+
+footer{
+  border-top:1px solid var(--line); margin-top:70px; padding:26px 20px 60px;
+  max-width:var(--maxw); margin-left:auto; margin-right:auto;
+  font-size:13px; color:var(--ink-3); line-height:1.75;
+}
+footer p{margin:0 0 8px}
+</style>
+</head>
+<body>
+
+<nav class="topbar"><div class="inner">
+  <a href="#how">怎么用</a>
+  <a href="#history">历史</a>
+  <a href="#people">人文</a>
+  <a href="#industry">产业</a>
+  <a href="#media">书影音</a>
+  <a href="#route">路线</a>
+  <a href="#practical">实用</a>
+</div></nav>
+
+<header class="hero">
+  <p class="kicker">行 前 手 册</p>
+  <h1>青海：一条通道、一座熔炉、<br>一块资源飞地</h1>
+  <p class="lede">大多数人把青海当"风景目的地"——湖、盐、雪山、公路。但青海真正特别的地方在于三条同时叠在一起的线索：它是<strong>一条走廊</strong>（唐蕃古道、丝路青海道），是<strong>一个多民族熔炉</strong>，同时又是中国<strong>资源与能源版图上极特殊的一块</strong>。</p>
+  <p class="lede">把这三条线放进行李，你在路上看到的东西会完全不一样：日月山不只是垭口，是唐蕃两大帝国的拉锯线；塔拉滩不只是荒滩，是全球罕见的水光互补光伏海；察尔汗不只是盐湖，是中国农田化肥和电动车电池的原料源头。</p>
+</header>
+
+<main>
+
+<h2 id="how"><span class="num">00</span>怎么用这份手册</h2>
+<p class="h2sub">出行前一次读完，路上按板块翻。</p>
+<div class="grid two">
+  <div class="card"><span class="tag">出发前 1 周</span><h4>读第 1、2 节</h4><p>历史脉络 + 民族人文。这两节决定你在西宁、湟源、塔尔寺看到的东西有没有"厚度"。</p></div>
+  <div class="card"><span class="tag b">出发前 2–3 晚</span><h4>刷第 4 节的"只挑三样"</h4><p>一部电影、一部纪录片、一本书。比看任何攻略都更接近你路上会遇到的人的真实状态。</p></div>
+  <div class="card"><span class="tag g">路上</span><h4>翻第 3、5 节</h4><p>看到光伏海、熔盐塔、盐湖采卤船时对照第 3 节；每天出发前对一眼第 5 节的海拔表。</p></div>
+  <div class="card"><span class="tag">随时</span><h4>第 6 节实用备忘</h4><p>海拔适应、季节、装备、点菜小抄。</p></div>
+</div>
+
+<!-- ============ 1 历史 ============ -->
+<h2 id="history"><span class="num">01</span>历史：一条走廊上的层层叠加</h2>
+<p class="h2sub">青海的历史不是"一个地方的历史"，而是<strong>一条通道被反复争夺、反复叠加</strong>的历史。理解了"通道"这个词，剩下的都好记。</p>
+
+<ul class="tl">
+  <li>
+    <span class="era">史前<span class="yr">距今约 4000+ 年</span></span>
+    <p>乐都<strong>柳湾</strong>出土近四万件彩陶，是中国最大的原始社会墓地之一。民和<strong>喇家遗址</strong>被称为"东方庞贝"，保存了四千年前地震发生瞬间的现场——母亲护着孩子的骨骸原位未动，还出土了<strong>世界已知最早的面条</strong>。</p>
+  </li>
+  <li>
+    <span class="era">汉 — 南北朝<span class="yr">前 2 世纪 – 6 世纪</span></span>
+    <p>这里是古羌人故地。西汉<strong>赵充国</strong>在湟水流域屯田，把农耕的边界推到了河湟谷地；王莽曾在青海湖畔设"<strong>西海郡</strong>"（今海晏三角城遗址）。4—7 世纪，鲜卑慕容部西迁建立<strong>吐谷浑</strong>，都城伏俟城在青海湖西岸，控制着绕开河西走廊的丝路支线"<strong>青海道</strong>"，靠转口贸易一度极为富庶。</p>
+  </li>
+  <li>
+    <span class="era">唐<span class="yr">7 – 9 世纪</span></span>
+    <p>663 年吐蕃灭吐谷浑，青海成为唐蕃两大帝国拉锯的主战场。<strong>唐蕃古道</strong>由长安经西宁、玉树入拉萨——文成公主走的就是这条路，<strong>日月山</strong>、<strong>倒淌河</strong>的传说都由此而来。今天你开车翻日月山，翻的是当年的国境线。</p>
+  </li>
+  <li>
+    <span class="era">宋 — 明<span class="yr">11 – 16 世纪</span></span>
+    <p>吐蕃后裔<strong>唃厮啰</strong>在今西宁建"青唐城"；北宋收复后设西宁州，"<strong>西宁</strong>"之名始于此（1104 年）。明代设西宁卫，湟源（<strong>丹噶尔</strong>）成为著名的<strong>茶马互市</strong>重镇，有"海藏咽喉""茶马商都"之称。1578 年，蒙古俺答汗与索南嘉措在青海湖畔仰华寺会晤——<strong>"达赖"这一名号正是在青海诞生的</strong>。</p>
+  </li>
+  <li>
+    <span class="era">清 — 民国<span class="yr">18 – 20 世纪</span></span>
+    <p>1724 年清廷平定罗卜藏丹津之乱后设西宁办事大臣，"<strong>青海</strong>"作为行政区名固定下来；1929 年正式建省。</p>
+  </li>
+  <li>
+    <span class="era">当代<span class="yr">1950s 至今</span></span>
+    <p>一个容易被忽略的层次：海晏金银滩的"<strong>原子城</strong>"（221 厂），中国第一颗原子弹和氢弹在这里研制成功，现在是国家级爱国主义教育基地，非常值得去。青藏公路（1954）、青藏铁路（2006 全线通车）也从这里出发。</p>
+  </li>
+</ul>
+
+<div class="callout tip">
+  <p><strong>一句话记忆法：</strong>羌人 → 吐谷浑（通道的收费站）→ 唐蕃拉锯（通道成了前线）→ 茶马互市（通道变成集市）→ 建省 → 原子城与青藏公路（通道变成国家工程）。你走的每一段路，基本都在这条线上。</p>
+</div>
+
+<!-- ============ 2 人文 ============ -->
+<h2 id="people"><span class="num">02</span>人文：汉、藏、回、土、蒙古、撒拉</h2>
+<p class="h2sub">通道的另一个结果，是人不停地在这里沉积下来。</p>
+
+<div class="stats">
+  <div class="stat"><span class="n">≈600 万</span><span class="l">全省常住人口</span></div>
+  <div class="stat"><span class="n">54%</span><span class="l">汉族</span></div>
+  <div class="stat"><span class="n">21%</span><span class="l">藏族</span></div>
+  <div class="stat"><span class="n">16%</span><span class="l">回族</span></div>
+</div>
+
+<p>另有土族、蒙古族、撒拉族。其中<strong>土族和撒拉族是青海独有的世居民族</strong>——<strong>互助</strong>是全国唯一的土族自治县，<strong>循化</strong>是全国唯一的撒拉族自治县。撒拉族先民据传八百年前从中亚撒马尔罕牵着白骆驼东迁而来，街子清真寺至今保存着一部随迁的<strong>手抄本《古兰经》</strong>。</p>
+
+<h3>宗教与艺术的六个坐标</h3>
+<div class="grid two">
+  <div class="card"><span class="tag">湟中</span><h4>塔尔寺</h4><p>格鲁派创始人宗喀巴的诞生地，藏传佛教六大寺院之一。<strong>酥油花、壁画、堆绣</strong>并称"艺术三绝"，建筑上是典型的藏汉融合。</p></div>
+  <div class="card"><span class="tag">黄南·同仁</span><h4>热贡艺术</h4><p>唐卡、堆绣、雕塑的发源地，吾屯村几乎家家画唐卡，已列入联合国非遗名录。</p></div>
+  <div class="card"><span class="tag">乐都</span><h4>瞿昙寺</h4><p>明代敕建的汉式建筑群，规制仿故宫，被称为"<strong>小故宫</strong>"。游客极少但分量极重——想避开人流看真东西，这里是首选。</p></div>
+  <div class="card"><span class="tag">西宁</span><h4>东关清真大寺</h4><p>西北四大清真寺之一，就在市区，半天可看。</p></div>
+  <div class="card"><span class="tag b">果洛</span><h4>《格萨尔》史诗</h4><p>世界最长的活态史诗，果洛是核心传承区，至今有说唱艺人。"活态"意思是它现在还在被唱，不是躺在书里。</p></div>
+  <div class="card"><span class="tag b">河湟谷地</span><h4>河湟花儿</h4><p>多民族共唱的山歌，也是联合国非遗。<strong>六月六花儿会</strong>最热闹——如果行程撞上，值得为它改路线。</p></div>
+</div>
+
+<h3>吃：记住这几个词就够点菜了</h3>
+<div class="tablewrap"><table>
+<tr><th>名称</th><th>是什么</th><th>提示</th></tr>
+<tr><td><strong>手抓羊肉</strong></td><td>清水煮羊肉，蘸椒盐或蒜泥，手抓着吃</td><td>青海羊几乎没有膻味，别加重口调料</td></tr>
+<tr><td><strong>尕面片</strong></td><td>指甲盖大小的面片汤，配羊肉或蔬菜</td><td>高原上最舒服的一餐，"尕"读 gǎ，小的意思</td></tr>
+<tr><td><strong>酿皮</strong></td><td>凉拌面皮，酸辣</td><td>西宁街头小吃，配烤肉</td></tr>
+<tr><td><strong>青稞酒</strong></td><td>青稞酿的白酒</td><td>高原上酒精上头快，控量</td></tr>
+<tr><td><strong>牦牛酸奶</strong></td><td>厚到能立住勺子，配白糖</td><td>肠胃敏感的人第一天少吃</td></tr>
+</table></div>
+
+<!-- ============ 3 产业 ============ -->
+<h2 id="industry"><span class="num">03</span>现在的支柱产业</h2>
+<p class="h2sub">青海 2025 年 GDP 约 <strong>4121.8 亿元</strong>，全国靠后（人均约 6.95 万元）。但它的产业结构非常独特——不是"小号的普通省份"，而是<strong>几个国家级战略资源的集中地</strong>。官方框架叫产业"<strong>四地</strong>"。</p>
+
+<h3>① 盐湖化工 —— 最核心的家底</h3>
+<p>柴达木盆地盐湖储量占全国一半以上。<strong>察尔汗盐湖</strong>是全国最大钾肥基地。</p>
+<div class="stats">
+  <div class="stat"><span class="n">757.5 万吨</span><span class="l">2025 年钾肥产量</span></div>
+  <div class="stat"><span class="n">16.9 万吨</span><span class="l">2025 年碳酸锂产量（+25.3%）</span></div>
+  <div class="stat"><span class="n">50%+</span><span class="l">全国盐湖储量占比</span></div>
+</div>
+<p>翻译成人话：<strong>中国农田里的化肥、和电动车电池里的锂，很大一部分原料出自这里。</strong>2025 年 2 月中国盐湖工业集团挂牌，正推动从"单一提钾"向<strong>钾锂镁钠协同开发</strong>转型。</p>
+
+<h3>② 清洁能源 —— 全国第一的指标在这里</h3>
+<div class="stats">
+  <div class="stat"><span class="n">7900 万 kW+</span><span class="l">清洁能源装机</span></div>
+  <div class="stat"><span class="n">93%+</span><span class="l">清洁能源装机占比</span></div>
+  <div class="stat"><span class="n">73%+</span><span class="l">新能源装机占比 · 全国第一</span></div>
+  <div class="stat"><span class="n">23 个</span><span class="l">绿电外送省区市</span></div>
+</div>
+<p>青海绿电已外送北京、上海、浙江、福建等 23 个省区市。海南州<strong>塔拉滩</strong>的千万千瓦级光伏园区 + 龙羊峡<strong>水光互补</strong>，是全球规模罕见的组合；德令哈、格尔木的<strong>光热发电</strong>在建规模全国第一。</p>
+<div class="callout tip">
+  <p><strong>这是可以当景点看的产业。</strong>走青甘大环线时：塔拉滩那片"光伏海洋"、板下放牧的"<strong>光伏羊</strong>"（板子挡风保墒，草长起来了，于是放羊来除草）、德令哈的<strong>熔盐塔</strong>——上千面定日镜把阳光聚到一个塔顶，夜里像一颗人造太阳。本身就值得停车。</p>
+</div>
+
+<h3>③ 生态旅游 —— 官方点名要做成支柱</h3>
+<p>这是官方明确要"推动成为全省支柱产业"的方向。"十四五"期间旅游总人次和总收入较"十三五"<strong>翻倍增长</strong>。当前热度最高的几处：青海湖、茶卡盐湖、察尔汗、大柴旦翡翠湖、黑独山、岗什卡雪山。</p>
+<div class="callout warn">
+  <p><strong>反过来说：</strong>你正处在这个产业被"做大"的过程中间。热门点位（茶卡、翡翠湖、黑独山）近年游客增速很快，旺季务必提前订票、错峰出发；小众点位（瞿昙寺、伏俟城、丹噶尔）反而清净。</p>
+</div>
+
+<h3>④ 绿色有机农畜产品</h3>
+<p>全国最大的有机草场。<strong>牦牛、藏羊、柴达木枸杞、春油菜</strong>（门源七月的万亩油菜花）、冷凉蔬菜，产品远销 50 多个国家和地区。你在门源看到的花海，同时也是一片农业产区。</p>
+
+<h3>此外还有几块</h3>
+<div class="grid two">
+  <div class="card"><h4>石油天然气</h4><p>柴达木的青海油田，格尔木、冷湖一带。冷湖同时还是国内新兴的<strong>天文观测基地</strong>。</p></div>
+  <div class="card"><h4>有色金属</h4><p>西部矿业的铅锌铜。</p></div>
+  <div class="card"><h4>新材料</h4><p>西宁的<strong>万吨级碳纤维基地</strong>打破了国外垄断。</p></div>
+  <div class="card"><h4>绿色算力</h4><p>近两年靠"绿电 + 低电价 + 低温"做起来的"东数西算"节点，算力规模已<strong>超 2.2 万 P</strong>。数据中心搬到高原，是因为这里天然省空调电费。</p></div>
+</div>
+
+<div class="callout">
+  <p><strong>一条贯穿逻辑：</strong>青海几乎所有产业都建立在同一组禀赋上——<strong>高海拔（冷、光照强）、干旱（盐湖蒸发成矿）、地广人稀（土地便宜）、水能富集（黄河上游）</strong>。风景为什么这样，产业就为什么这样。这是同一件事的两面。</p>
+</div>
+
+<!-- ============ 4 书影音 ============ -->
+<h2 id="media"><span class="num">04</span>行前书影音清单</h2>
+<p class="h2sub">按投入时间由少到多排。都是跟青海<strong>强相关</strong>的（不是泛泛的"藏地"）。勾选状态会存在你这台设备的浏览器里。</p>
+
+<h3>电影：先看万玛才旦</h3>
+<p>万玛才旦是青海海南州<strong>贵德</strong>人，"藏地电影新浪潮"的开创者，他所有片子都在青海拍。看他的电影，比看任何攻略都更接近你路上会遇到的人的真实状态。</p>
+<ul class="check" data-key="film">
+  <li><input type="checkbox"><div class="body"><div class="t">静静的嘛呢石</div><div class="meta">万玛才旦 · 2005</div><div class="d">一个小喇嘛过年回家看电视，传统与外部世界的第一次碰撞。最温柔的一部，适合入门。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">塔洛</div><div class="meta">万玛才旦 · 2015 · 黑白</div><div class="d">一个牧羊人进城办身份证。关于"我是谁"。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">撞死了一只羊</div><div class="meta">万玛才旦 · 2018 · 王家卫监制</div><div class="d">可可西里公路上的司机与杀手，最风格化的一部。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">气球<span class="pick">只挑三样</span></div><div class="meta">万玛才旦 · 2019</div><div class="d">计划生育、信仰与一个牧民家庭的现实困境。个人认为是他最好的一部。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">雪豹<span class="pick">去果洛必看</span></div><div class="meta">万玛才旦 · 2023 · 遗作 · 东京国际电影节最佳影片</div><div class="d">2023 年 5 月他因高原反应突发去世后上映。在果洛玛多县<strong>冬格措纳湖</strong>拍摄：一只雪豹咬死牧民九只羊，牧民、僧人、记者、官员各执一词。如果你要去果洛或三江源，看这部。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">太阳总在左边 / 阿拉姜色</div><div class="meta">松太加（黄南同仁人）· 2011 / 2018</div><div class="d">另一位青海籍导演。《阿拉姜色》讲一对夫妻的朝圣路，情感极扎实。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">一个和四个</div><div class="meta">久美成列（万玛才旦之子）· 2021</div><div class="d">森林公安题材，雪山木屋里的四个人互相试探，节奏很紧。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">可可西里</div><div class="meta">陆川 · 2004</div><div class="d">非藏族视角里绕不开的一部。反盗猎巡山队的故事，看完再走青藏公路沿线，感受完全不同。</div></div></li>
+</ul>
+
+<h3>纪录片：两三个晚上就能看完</h3>
+<ul class="check" data-key="doc">
+  <li><input type="checkbox"><div class="body"><div class="t">青海·我们的国家公园<span class="pick">只挑三样</span></div><div class="meta">2021 · 3 集 · 央视纪录频道</div><div class="d">最对口的一部。分《草·海》《冰·河》《峡·谷》三集，分别拍黄河源与祁连山、高海拔冰川生态、以及长期住在这里的人如何理解自然。导演李晓特别强调了中国国家公园的特点：<strong>三江源里仍有大量原住牧民生活</strong>，这跟欧美纯保护区式的国家公园不一样。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">航拍中国 第三季 · 青海篇</div><div class="meta">约 50 分钟</div><div class="d">最快建立空间感。看完你会明白青海为什么"景点之间要开五小时车"。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">平衡</div><div class="meta">彭辉 · 2000</div><div class="d">拍可可西里野牦牛队反盗猎的老纪录片，粗粝、真实、沉重，是《可可西里》的现实原型。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">雪豹和她的朋友们</div><div class="meta">奚志农团队 · 2022</div><div class="d">在玉树<strong>昂赛</strong>拍的，雪豹与当地牧民的共存。昂赛现在有社区自然体验营地，可以预约。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">河西走廊</div><div class="meta">2015 · 10 集</div><div class="d">主角是甘肃，但吐谷浑、丝路青海道、唐蕃关系都在里面。看完你在湟源、日月山会有实感。</div></div></li>
+</ul>
+
+<h3>书</h3>
+<ul class="check" data-key="book">
+  <li><input type="checkbox"><div class="body"><div class="t">雪山大地 · 杨志军<span class="pick">只挑三样</span></div><div class="meta">2022 · 第十一届茅盾文学奖 · 约 60 万字</div><div class="d">五部获奖作品中<strong>得票最高</strong>的一部。杨志军以致敬父辈的心情，写了三代人的青海生活，青藏高原上汉藏两个家庭的交融。故事从一位汉族科长到青海沁多草原蹲点、住进牧民桑杰家开始，一场洪水中桑杰的妻子为救他被卷走，两家人从此结下生死羁绊。六十万字但极好读，写的正是 1950 年代以来<strong>青海牧区的整个变迁</strong>。他早年的《藏獒》《环湖崩溃》《巴颜喀拉的孩子》也都是青海题材。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">乌金的牙齿 / 嘛呢石，静静地敲 · 万玛才旦</div><div class="meta">短篇小说集</div><div class="d">他很多电影都改编自这些小说。路上零碎时间读最合适。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">格萨尔王 · 阿来</div><div class="meta">重述史诗</div><div class="d">读完再去果洛听说唱艺人，你会知道自己在听什么。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">吐谷浑史 · 周伟洲</div><div class="meta">学术著作，但不难读</div><div class="d">想搞清楚青海湖西岸那座<strong>伏俟城</strong>遗址到底是怎么回事，这本是标准答案。</div></div></li>
+  <li><input type="checkbox"><div class="body"><div class="t">青海通史 · 崔永红 等</div><div class="meta">工具书性质</div><div class="d">不必通读。按你行程要去的地方翻对应章节。</div></div></li>
+</ul>
+
+<div class="callout tip">
+  <p><strong>如果时间只够挑三样：</strong>《气球》或《雪豹》（电影）+《青海·我们的国家公园》（纪录片）+《雪山大地》（书）。<br>一部让你理解<strong>人</strong>，一部让你理解<strong>地</strong>，一本让你理解<strong>这七十年里这片土地发生了什么</strong>。</p>
+  <p><button class="resetbtn" id="reset">清空所有勾选</button></p>
+</div>
+
+<!-- ============ 5 路线 ============ -->
+<h2 id="route"><span class="num">05</span>路线：把三条线叠在风景上走</h2>
+<p class="h2sub">青海最好的旅行方式，是让历史线、产业线和自然风光在同一条路上重合。</p>
+
+<div class="route">
+  <span>西宁</span><i>→</i><span>湟源丹噶尔</span><i>→</i><span>日月山·倒淌河</span><i>→</i><span>金银滩原子城</span><i>→</i><span>青海湖</span><i>→</i><span>茶卡 / 塔拉滩</span><i>→</i><span>德令哈</span><i>→</i><span>格尔木</span>
+</div>
+
+<div class="tablewrap"><table>
+<tr><th>站点</th><th>历史线</th><th>产业线</th><th>约海拔</th></tr>
+<tr><td><strong>西宁</strong></td><td>青唐城、东关清真大寺、塔尔寺（湟中）</td><td>碳纤维新材料、绿色算力</td><td class="num">2260 m</td></tr>
+<tr><td><strong>湟源丹噶尔</strong></td><td>明清茶马互市重镇，"海藏咽喉"</td><td>—</td><td class="num">2700 m</td></tr>
+<tr><td><strong>日月山 / 倒淌河</strong></td><td>唐蕃古道，文成公主传说，农牧分界线</td><td>—</td><td class="num">3520 m</td></tr>
+<tr><td><strong>金银滩·原子城</strong></td><td>221 厂，两弹研制地</td><td>—</td><td class="num">3100 m</td></tr>
+<tr><td><strong>青海湖</strong></td><td>西海郡、仰华寺会晤、吐谷浑伏俟城（西岸）</td><td>生态旅游核心</td><td class="num">3200 m</td></tr>
+<tr><td><strong>茶卡 / 塔拉滩</strong></td><td>—</td><td>盐湖 + 千万千瓦光伏园区、水光互补、光伏羊</td><td class="num">3100 m</td></tr>
+<tr><td><strong>德令哈</strong></td><td>—</td><td>光热熔盐塔（在建规模全国第一）</td><td class="num">2980 m</td></tr>
+<tr><td><strong>格尔木</strong></td><td>青藏公路起点</td><td>察尔汗盐湖、青海油田</td><td class="num">2800 m</td></tr>
+</table></div>
+
+<h3>需要单独安排时间的两块</h3>
+<div class="grid two">
+  <div class="card"><span class="tag">+2 天</span><h4>黄南·同仁（热贡）</h4><p>唐卡、堆绣、吾屯上下寺。从西宁往东南，跟大环线不同方向，硬塞进去会很赶。</p></div>
+  <div class="card"><span class="tag">+3–4 天</span><h4>玉树 / 果洛</h4><p>三江源腹地、格萨尔核心传承区、昂赛雪豹社区。海拔一上就是 3700–4200 m，<strong>不建议放在行程前段</strong>。</p></div>
+</div>
+
+<!-- ============ 6 实用 ============ -->
+<h2 id="practical"><span class="num">06</span>实用备忘</h2>
+<p class="h2sub">最影响体验的其实不是攻略，是海拔和季节。</p>
+
+<h3>海拔：给身体两天缓冲</h3>
+<div class="callout warn">
+  <p>青海平均海拔 <strong>3000 米以上</strong>。行前请<strong>留一到两天在西宁（2260 m）适应</strong>，别下飞机就直奔果洛、玉树。</p>
+  <p>实操要点：前两天不洗澡、不剧烈运动、不饮酒、不暴食；多喝水；感冒未愈不上高原；有高血压/心脏病史先问医生。红景天类需<strong>提前一周</strong>开始吃才有意义，落地再吃基本是心理安慰。</p>
+</div>
+
+<h3>季节</h3>
+<div class="tablewrap"><table>
+<tr><th>时间</th><th>特点</th></tr>
+<tr><td><strong>6 月下 – 8 月</strong></td><td>旺季。门源油菜花约七月，青海湖最美，但人多价高，热门点位需提前订。</td></tr>
+<tr><td><strong>9 – 10 月上</strong></td><td>个人最推荐。天空通透、游客回落、胡杨与草原转色，只是早晚已经很冷。</td></tr>
+<tr><td><strong>11 – 4 月</strong></td><td>淡季，部分高海拔道路和景区封闭，青海湖有冰情。想拍雪山与静谧感可以，但对行程弹性要求高。</td></tr>
+</table></div>
+
+<h3>装备：一句话版</h3>
+<p><strong>按"一天过四季"准备。</strong>冲锋衣 + 抓绒（七月夜里也冷）、高倍防晒与唇膏（紫外线是平原数倍）、墨镜、保温杯、常用药 + 肠胃药、充电宝（自驾段长时间没补给）。自驾请留够加油余量，柴达木段加油站间距很大。</p>
+
+<h3>路上的三个"看懂"</h3>
+<div class="grid two">
+  <div class="card"><h4>看懂一座寺</h4><p>塔尔寺看"三绝"（酥油花、壁画、堆绣）和藏汉合璧的屋顶；瞿昙寺看明代官式建筑的规制。别只拍外观。</p></div>
+  <div class="card"><h4>看懂一片板子</h4><p>塔拉滩的光伏板下有草有羊；德令哈的定日镜阵围着一座熔盐塔。前者是"光伏 + 生态修复"，后者是"能发夜电的太阳能"。</p></div>
+  <div class="card"><h4>看懂一片盐</h4><p>茶卡是旅游化的盐湖；察尔汗是生产中的钾肥基地——采卤船、盐桥、结晶池，是工业现场不是网红点。</p></div>
+  <div class="card"><h4>看懂一条河</h4><p>湟水谷地是农耕区，翻过日月山就是牧区。这条农牧分界线，解释了青海一半的历史。</p></div>
+</div>
+
+</main>
+
+<footer>
+  <p><strong>数据口径</strong>：GDP、钾肥/碳酸锂产量、清洁能源装机等为 2025 年公开数据；人口民族构成为近年普查口径；海拔为常见约数，仅供行程规划参考。</p>
+  <p>本页为个人行前整理，非官方旅游指南。景区开放情况、票务与道路状况请以出行前的官方信息为准。</p>
+  <p style="margin-top:14px">青海行前手册 · 2026-08</p>
+</footer>
+
+<script>
+(function(){
+  var LS='qh-checklist-v1';
+  var state={};
+  try{ state=JSON.parse(localStorage.getItem(LS)||'{}'); }catch(e){ state={}; }
+
+  document.querySelectorAll('.check').forEach(function(list){
+    var key=list.dataset.key;
+    list.querySelectorAll('li').forEach(function(li,i){
+      var id=key+'-'+i;
+      var box=li.querySelector('input');
+      if(state[id]){ box.checked=true; li.classList.add('done'); }
+      box.addEventListener('change',function(){
+        li.classList.toggle('done',box.checked);
+        state[id]=box.checked;
+        try{ localStorage.setItem(LS,JSON.stringify(state)); }catch(e){}
+      });
+    });
+  });
+
+  document.getElementById('reset').addEventListener('click',function(){
+    state={};
+    try{ localStorage.removeItem(LS); }catch(e){}
+    document.querySelectorAll('.check input').forEach(function(b){ b.checked=false; });
+    document.querySelectorAll('.check li').forEach(function(li){ li.classList.remove('done'); });
+  });
+})();
+</script>
+</body>
+</html>
